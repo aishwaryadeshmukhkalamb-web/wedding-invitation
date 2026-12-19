@@ -51,7 +51,7 @@
 
     .cover { position: fixed; z-index: 20; inset: 0; display: grid; place-items: center; overflow: hidden; padding: 12px; background: #f3e5cd; transition: opacity .8s ease, visibility .8s ease; }
     .cover.dismissed { opacity: 0; visibility: hidden; pointer-events: none; }
-    .cover-card { position: relative; display: grid; width: min(560px, calc(100vw - 24px), calc((100svh - 24px) * .6)); aspect-ratio: 429 / 715; min-height: 0; grid-template-columns: 1fr; overflow: hidden; border: 1px solid var(--line); background: #fffdf8; box-shadow: 0 22px 65px rgba(100, 43, 53, .16); transform-origin: center; }
+    .cover-card { position: relative; display: grid; width: min(560px, calc(100vw - 24px), calc((100svh - 24px) * .6)); aspect-ratio: 429 / 715; min-height: 0; grid-template-columns: 1fr; overflow: hidden; border: 1px solid var(--line); background: #fffdf8; box-shadow: 0 22px 65px rgba(100, 43, 53, .16); transform-origin: center; container-type: inline-size; }
     .cover-copy { position: relative; z-index: 3; display: flex; width: 100%; height: 100%; flex-direction: column; align-items: center; justify-content: flex-start; padding: 4% 8% 0; text-align: center; }
     .cover-ganesh { position: relative; display: grid; width: 58px; height: 58px; flex: 0 0 auto; place-items: center; margin-top: 3%; border: 1px solid var(--line); border-radius: 50%; background: #fff8e6; box-shadow: inset 0 0 0 5px rgba(184, 138, 67, .08); color: var(--vermilion); font: 1.55rem var(--devanagari); line-height: 1; text-align: center; animation: mandala-turn 24s linear infinite; }
     .cover-ganesh:before { position: absolute; z-index: 1; inset: -9px; border: 1px dashed rgba(255, 255, 255, .98); border-radius: 50%; background: radial-gradient(circle at 50% 0, #fff 0 2px, transparent 3px), radial-gradient(circle at 100% 50%, #fff 0 2px, transparent 3px), radial-gradient(circle at 50% 100%, #fff 0 2px, transparent 3px), radial-gradient(circle at 0 50%, #fff 0 2px, transparent 3px); content: ""; pointer-events: none; filter: drop-shadow(0 0 4px rgba(255, 255, 255, .95)); animation: om-orbit 18s linear infinite; }
@@ -294,6 +294,17 @@
       .countdown-units { gap: 7px; }
       .count-unit { min-width: 65px; padding: 10px 5px; }
       .count-unit strong { font-size: 1.6rem; }
+    }
+    @supports (width: 1cqw) {
+      .cover-ganesh { width: clamp(32px, 12cqw, 58px); height: clamp(32px, 12cqw, 58px); font-size: clamp(1rem, 5.7cqw, 1.55rem); }
+      .cover-text { margin-top: clamp(14px, 6.55cqw, 24px); }
+      .cover-mantra { margin-top: clamp(2px, 1.35cqw, 8px); font-size: clamp(.65rem, 3.3cqw, .9rem); }
+      .cover-copy .eyebrow { margin-top: clamp(0px, 1.1cqw, 6px); font-size: clamp(.42rem, 2.1cqw, .73rem); }
+      .cover-name-group { margin-top: clamp(4px, 2.15cqw, 12px); }
+      .cover-title { margin-bottom: clamp(2px, .55cqw, 3px); font-size: clamp(1.65rem, 8cqw, 2.8rem); }
+      .cover-names { font-size: clamp(1.2rem, 5.3cqw, 2.2rem); line-height: 1.2; }
+      .cover-note { max-width: min(350px, 78cqw); margin-top: clamp(2px, 1.3cqw, 7px); font-size: clamp(.72rem, 3.15cqw, .9rem); line-height: 1.42; }
+      .open-invite { min-height: clamp(28px, 9.8cqw, 42px); margin-top: clamp(3px, 1.65cqw, 9px); padding: clamp(5px, 1.9cqw, 10px) clamp(10px, 4cqw, 22px); font-size: clamp(.7rem, 3.1cqw, 1rem); }
     }
     @media (max-height: 560px) {
       .cover-copy { padding-top: 2%; }
