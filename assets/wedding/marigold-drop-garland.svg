@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" fill="none">
+  <defs>
+    <g id="marigold-gold">
+      <g fill="#f2ad22">
+        <ellipse cy="-7" rx="4.3" ry="7"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(45)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(90)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(135)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(180)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(225)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(270)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(315)"/>
+      </g>
+      <circle r="4" fill="#d66b19"/>
+    </g>
+    <g id="marigold-orange">
+      <g fill="#e87518">
+        <ellipse cy="-7" rx="4.3" ry="7"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(45)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(90)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(135)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(180)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(225)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(270)"/>
+        <ellipse cy="-7" rx="4.3" ry="7" transform="rotate(315)"/>
+      </g>
+      <circle r="4" fill="#a94423"/>
+    </g>
+    <pattern id="flower-chain" width="48" height="36" patternUnits="userSpaceOnUse">
+      <use href="#marigold-gold" x="12" y="18"/>
+      <use href="#marigold-orange" x="36" y="18"/>
+    </pattern>
+    <pattern id="flower-swag" width="280" height="64" patternUnits="userSpaceOnUse">
+      <path d="M0 0Q70 48 140 0Q210 48 280 0" stroke="#e87518" stroke-width="7" stroke-dasharray="1 9" stroke-linecap="round"/>
+      <path d="M0 0Q70 48 140 0Q210 48 280 0" stroke="#f2ad22" stroke-width="2" stroke-dasharray="1 12" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="flower-pendant" width="140" height="132" patternUnits="userSpaceOnUse">
+      <path d="M70 0v8" stroke="#b88a43" stroke-width="2"/>
+      <g transform="translate(70 19) scale(.62)"><use href="#marigold-orange"/></g>
+      <path d="M70 25v6" stroke="#d66b19" stroke-width="2"/>
+      <g transform="translate(70 39) scale(.48)"><use href="#marigold-gold"/></g>
+      <path d="M70 43v6" stroke="#d66b19" stroke-width="2"/>
+      <g transform="translate(70 56) scale(.38)"><use href="#marigold-orange"/></g>
+      <path d="M70 60v5" stroke="#d66b19" stroke-width="2"/>
+      <path d="M70 64C56 83 56 101 70 126 84 101 84 83 70 64Z" fill="#34743f" stroke="#285e36" stroke-width="1.5"/>
+      <path d="M65 70C49 81 47 94 58 108 68 96 68 83 65 70ZM75 70C91 81 93 94 82 108 72 96 72 83 75 70Z" fill="#438a45" stroke="#285e36" stroke-width="1.5"/>
+      <path d="M70 70v49M65 76l-7 27M75 76l7 27" stroke="#91ad4c" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+  <path d="M0 18H1200" stroke="#b88a43" stroke-width="2"/>
+  <rect y="0" width="1200" height="36" fill="url(#flower-chain)"/>
+  <rect y="22" width="1200" height="64" fill="url(#flower-swag)"/>
+  <rect y="18" width="1200" height="132" fill="url(#flower-pendant)"/>
+</svg>
